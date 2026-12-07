@@ -1,0 +1,13 @@
+# One character per line. Lines starting with # are ignored.
+Spider-Man
+Iron Man
+Captain America
+Black Widow
+Thor
+Hulk
+Storm
+Wolverine
+Black Panther
+Scarlet Witch
+Doctor Strange
+Captain Marvel

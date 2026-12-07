@@ -1,0 +1,27 @@
+# Allowlist: ignore everything, then opt in only the analysis code + result files.
+/*
+!/.gitignore
+!/README.md
+!/.env.example
+!/requirements.txt
+!/start.ps1
+!/doomsday.py
+!/fetch_bios.py
+!/characters.txt
+
+!/doomsday/
+/doomsday/social_clips.py
+/doomsday/reddit_scrape.py
+
+!/output/
+/output/*
+!/output/doomsday_report.md
+!/output/character_sentiment.csv
+!/output/character_sentiment_before_fix.csv
+!/output/doomsday_bios.csv
+!/output/doomsday_bios.json
+
+# Never commit secrets or caches, even if the rules above change.
+.env
+__pycache__/
+*.pyc
